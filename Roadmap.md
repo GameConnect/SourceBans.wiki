@@ -29,6 +29,7 @@ SourceBans 2.0 will not be compatible with 1.x. However, we will try every effor
 * Overrides
 * Settings page
 * Theme design
+* TinyMCE for comments and dashboard text
 * Updater
 * Version checker
 * Your account page
