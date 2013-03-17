@@ -22,11 +22,13 @@ SourceBans 2.0 will not be compatible with 1.x. However, we will try every effor
 * Web plugins
 
 ### Todos
+* Actions
 * API tutorial
 * Comments
 * Dashboard block popup
 * Delete, edit, import and unban bans
 * Import admins and groups
+* Logs
 * Overrides
 * Settings page
 * Theme design
