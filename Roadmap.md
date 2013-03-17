@@ -12,6 +12,7 @@ SourceBans 2.0 will not be compatible with 1.x. However, we will try every effor
 * Pretty URLs support
 * Public permanent bans export
 * Server queries & RCON page
+* Version checker
 
 ### Work in progress
 * Admin pages
@@ -30,9 +31,7 @@ SourceBans 2.0 will not be compatible with 1.x. However, we will try every effor
 * Import admins and groups
 * Logs
 * Overrides
-* Settings page
 * Theme design
 * TinyMCE for comments and dashboard text
 * Updater
-* Version checker
 * Your account page
