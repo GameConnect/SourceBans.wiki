@@ -9,6 +9,7 @@ SourceBans 2.0 will not be compatible with 1.x. However, we will try every effor
 * Dashboard, Bans and Servers pages
 * Game plugin
 * Geo IP and Mailer support
+* Import admins, bans and server groups
 * KeyValues and SMC parsers
 * Pretty URLs support
 * Public permanent bans export
@@ -28,8 +29,7 @@ SourceBans 2.0 will not be compatible with 1.x. However, we will try every effor
 * API tutorial
 * Comments
 * Dashboard block popup
-* Delete, edit, import and unban bans
-* Import admins and groups
+* Delete, edit and unban bans
 * Logs
 * Lost password page
 * Overrides
