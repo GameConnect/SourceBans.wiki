@@ -30,6 +30,7 @@ SourceBans 2.0 will not be compatible with 1.x. However, we will try every effor
 * Delete, edit, import and unban bans
 * Import admins and groups
 * Logs
+* Lost password page
 * Overrides
 * Theme design
 * TinyMCE for comments and dashboard text
