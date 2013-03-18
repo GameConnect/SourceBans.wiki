@@ -9,6 +9,7 @@ SourceBans 2.0 will not be compatible with 1.x. However, we will try every effor
 * Dashboard, Bans and Servers pages
 * Game plugin
 * Geo IP and Mailer support
+* KeyValues and SMC parsers
 * Pretty URLs support
 * Public permanent bans export
 * Server queries & RCON page
