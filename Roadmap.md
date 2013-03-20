@@ -14,6 +14,7 @@ SourceBans 2.0 will not be compatible with 1.x. However, we will try every effor
 * Pretty URLs support
 * Public permanent bans export
 * Server queries & RCON page
+* Steam Community Data and Web API
 * Version checker
 
 ### Work in progress
