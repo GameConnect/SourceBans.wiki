@@ -20,21 +20,23 @@ SourceBans 2.0 will not be compatible with 1.x. However, we will try every effor
 ### Work in progress
 * Admin pages
 * Installer
+* Lost password page
 * Right-click menu on Servers page
 * Submit ban and Protest ban pages
 * Translations
 * Web plugins
+* Your account page
 
-### Todos
+### Todos BEFORE Alpha
 * Actions
-* API tutorial
-* Comments
-* Dashboard block popup
 * Delete, edit and unban bans
 * Logs
-* Lost password page
 * Overrides
 * Theme design
 * TinyMCE for comments and dashboard text
+
+### Todos AFTER Alpha
+* API tutorial
+* Comments
+* Dashboard block popup
 * Updater
-* Your account page
