@@ -29,9 +29,7 @@ SourceBans 2.0 will not be compatible with 1.x. However, we will try every effor
 * Web plugins
 
 ### Todos BEFORE Alpha
-* Actions
 * Delete, edit and unban bans
-* Logs
 * Overrides
 * Theme design
 
