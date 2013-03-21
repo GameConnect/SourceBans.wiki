@@ -40,3 +40,4 @@ SourceBans 2.0 will not be compatible with 1.x. However, we will try every effor
 * Comments with TinyMCE
 * Dashboard block popup
 * Updater
+* Upgrade script for SourceBans 1.x
