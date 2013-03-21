@@ -11,21 +11,21 @@ SourceBans 2.0 will not be compatible with 1.x. However, we will try every effor
 * Geo IP and Mailer support
 * Import admins, bans and server groups
 * KeyValues and SMC parsers
+* Lost password page
 * Pretty URLs support
 * Public permanent bans export
 * Server queries & RCON page
 * Steam Community Data and Web API
 * Version checker
+* Your account page
 
 ### Work in progress
 * Admin pages
 * Installer
-* Lost password page
 * Right-click menu on Servers page
 * Submit ban and Protest ban pages
 * Translations
 * Web plugins
-* Your account page
 
 ### Todos BEFORE Alpha
 * Actions
