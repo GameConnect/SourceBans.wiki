@@ -6,7 +6,7 @@ SourceBans 2.0 will not be compatible with 1.x. However, we will try every effor
 * API
 * Authentication and permission checks
 * Automatic documentation generation
-* Dashboard, Bans and Servers pages
+* Dashboard, Bans, Servers, Submit ban and Protest ban pages
 * Game plugin
 * Geo IP and Mailer support
 * Import admins, bans and server groups
@@ -24,7 +24,6 @@ SourceBans 2.0 will not be compatible with 1.x. However, we will try every effor
 * Admin pages
 * Installer
 * Right-click menu on Servers page
-* Submit ban and Protest ban pages
 * Translations
 * Web plugins
 
