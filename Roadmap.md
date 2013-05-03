@@ -7,6 +7,7 @@ SourceBans 2.0 will not be compatible with 1.x. However, we will try every effor
 * Authentication and permission checks
 * Automatic documentation generation
 * Dashboard, Bans, Servers, Submit ban and Protest ban pages
+* Delete, edit and unban bans
 * Game plugin
 * Geo IP and Mailer support
 * Import admins, bans and server groups
@@ -28,7 +29,6 @@ SourceBans 2.0 will not be compatible with 1.x. However, we will try every effor
 * Web plugins
 
 ### Todos BEFORE Alpha
-* Delete, edit and unban bans
 * Overrides
 * Theme design
 
