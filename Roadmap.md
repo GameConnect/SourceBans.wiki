@@ -24,12 +24,12 @@ SourceBans 2.0 will not be compatible with 1.x. However, we will try every effor
 ### Work in progress
 * Admin pages
 * Installer
+* Overrides
 * Right-click menu on Servers page
 * Translations
 * Web plugins
 
 ### Todos BEFORE Alpha
-* Overrides
 * Theme design
 
 ### Todos AFTER Alpha
