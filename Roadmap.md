@@ -18,6 +18,7 @@ SourceBans 2.0 will not be compatible with 1.x. However, we will try every effor
 * Server queries & RCON page
 * Steam Community Data and Web API
 * TinyMCE
+* Translations
 * Version checker
 * Your account page
 
@@ -26,15 +27,14 @@ SourceBans 2.0 will not be compatible with 1.x. However, we will try every effor
 * Installer
 * Overrides
 * Right-click menu on Servers page
-* Translations
 * Web plugins
 
 ### Todos BEFORE Alpha
-* Theme design
 
 ### Todos AFTER Alpha
 * API tutorial
 * Comments with TinyMCE
 * Dashboard block popup
+* Theme design
 * Updater
 * Upgrade script for SourceBans 1.x
