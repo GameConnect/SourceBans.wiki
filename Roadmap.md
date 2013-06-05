@@ -25,7 +25,6 @@ SourceBans 2.0 will not be compatible with 1.x. However, we will try every effor
 ### Work in progress
 * Admin pages
 * Installer
- - Comments table syntax is screwwy references ban_id that isn't a column, and then if placed in references MySQL error #1005
 * Overrides
 * Right-click menu on Servers page
 * Web plugins
