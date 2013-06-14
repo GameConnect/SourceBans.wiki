@@ -27,6 +27,7 @@ SourceBans 2.0 will not be compatible with 1.x. However, we will try every effor
 * Installer
 * Overrides
 * Right-click menu on Servers page
+* Updater
 * Web plugins
 
 ### Todos BEFORE Alpha
@@ -36,5 +37,4 @@ SourceBans 2.0 will not be compatible with 1.x. However, we will try every effor
 * Comments with TinyMCE
 * Dashboard block popup
 * Theme design
-* Updater
 * Upgrade script for SourceBans 1.x
