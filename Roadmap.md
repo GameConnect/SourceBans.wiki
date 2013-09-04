@@ -3,9 +3,11 @@
 SourceBans 2.0 will not be compatible with 1.x. However, we will try every effort to make the transition as easy as possible.
 
 ### Ready
+* Admin pages
 * API
 * Authentication and permission checks
 * Automatic documentation generation
+* Comments with TinyMCE
 * Dashboard, Bans, Servers, Submit ban and Protest ban pages
 * Delete, edit and unban bans
 * Game plugin
@@ -20,21 +22,19 @@ SourceBans 2.0 will not be compatible with 1.x. However, we will try every effor
 * TinyMCE
 * Translations
 * Version checker
+* Web plugins
 * Your account page
 
 ### Work in progress
-* Admin pages
+* API tutorial
 * Installer
 * Overrides
 * Right-click menu on Servers page
 * Updater
-* Web plugins
 
 ### Todos BEFORE Alpha
 
 ### Todos AFTER Alpha
-* API tutorial
-* Comments with TinyMCE
 * Dashboard block popup
 * Theme design
 * Upgrade script for SourceBans 1.x
